@@ -105,7 +105,7 @@ Dataset access follows language conventions: Julia exposes `datasets()`, `datapa
 
 Please cite the corresponding working paper when a diagnostic is used:
 
-- Halkiewicz, Stanislaw M. S. (2026). *Exact Inference in Fixed-Effect Regressions with Concentrated Identifying Variation*.
+- Halkiewicz, Stanislaw M. S. (2026). *Cyclical Tendencies in Fixed-Effect Regressions with Concentrated Identifying Variation*.
 - Halkiewicz, Stanislaw M. S. (2026). *Breakdown Reliability for Saturated Fixed-Effect Inference*.
 - Halkiewicz, Stanislaw M. S. (2026). *Positive Weights Do Not Certify TWFE Inference*.
 

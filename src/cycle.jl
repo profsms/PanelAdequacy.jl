@@ -1,6 +1,6 @@
 # =============================================================================
 # Cycle-inference module — exact inference under concentrated identifying variation
-# SOURCE: Paper A / JBES (cycle_inference.tex), "Exact Inference in Fixed-Effect
+# SOURCE: Paper A / JBES (cycle_inference.tex), "Cyclical Tendencies in Fixed-Effect
 # Regressions with Concentrated Identifying Variation".
 #
 # WHY THIS MODULE EXISTS. The diffuse companion's Gaussian limits require the self-normalized
